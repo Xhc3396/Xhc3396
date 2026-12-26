@@ -1,9 +1,9 @@
 <div align="center">
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/banner-dark.svg?v=2" />
-  <source media="(prefers-color-scheme: light)" srcset="./assets/banner-light.svg?v=2" />
-  <img src="./assets/banner-light.svg?v=2" width="100%" alt="欢迎来到喜欢吃就多吃的书屋" />
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/hero-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="./assets/hero-light.svg" />
+  <img src="./assets/hero-light.svg" width="100%" alt="欢迎来到喜欢吃就多吃的书屋" />
 </picture>
 
 <br />

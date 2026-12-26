@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 230" width="860" height="230" role="img" aria-label="欢迎来到 Xhc3396 的主页">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 230" width="860" height="230" role="img" aria-label="欢迎来到喜欢吃就多吃的主页">
   <defs>
     <linearGradient id="bgLight" x1="0%" y1="0%" x2="100%" y2="100%">
       <stop offset="0%" stop-color="#f8fbfd" />
@@ -14,7 +14,7 @@
     </pattern>
     <clipPath id="typingClipL">
       <rect x="72" y="84" width="0" height="54">
-        <animate attributeName="width" values="0;490;490" keyTimes="0;0.55;1" dur="3.6s" fill="freeze" calcMode="spline" keySplines="0.22 1 0.36 1; 0 0 1 1" />
+        <animate attributeName="width" values="0;536;536" keyTimes="0;0.58;1" dur="3.6s" fill="freeze" calcMode="spline" keySplines="0.22 1 0.36 1; 0 0 1 1" />
       </rect>
     </clipPath>
   </defs>
@@ -97,12 +97,12 @@
 
   <!-- Animated Typing Main Title -->
   <g clip-path="url(#typingClipL)">
-    <text x="72" y="123" class="font-cn" font-size="31" font-weight="700" letter-spacing="1.2" fill="#1b3548">你好，欢迎来到 Xhc3396 的小窝</text>
+    <text x="72" y="122" class="font-cn" font-size="28" font-weight="700" letter-spacing="1" fill="#1b3548">你好，欢迎来到「喜欢吃就多吃」的小窝</text>
   </g>
 
   <!-- Moving & Blinking Cursor -->
   <rect class="cursor-blink" x="72" y="96" width="3" height="32" rx="1.5" fill="#3b6684">
-    <animate attributeName="x" values="72;546;546" keyTimes="0;0.55;1" dur="3.6s" fill="freeze" calcMode="spline" keySplines="0.22 1 0.36 1; 0 0 1 1" />
+    <animate attributeName="x" values="72;600;600" keyTimes="0;0.58;1" dur="3.6s" fill="freeze" calcMode="spline" keySplines="0.22 1 0.36 1; 0 0 1 1" />
   </rect>
 
   <!-- Subtitle -->

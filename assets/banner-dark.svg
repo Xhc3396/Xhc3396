@@ -97,7 +97,7 @@
 
   <!-- Animated Typing Main Title -->
   <g clip-path="url(#typingClip)" class="text-shadow">
-    <text x="44" y="364" class="font-cn" font-size="26" font-weight="700" letter-spacing="1" fill="#f8fbff">你好，欢迎来到「喜欢吃就多吃」的小窝</text>
+    <text x="44" y="364" class="font-cn" font-size="26" font-weight="700" letter-spacing="1" fill="#f8fbff">你好，欢迎来到「喜欢吃就多吃」的书屋</text>
   </g>
 
   <!-- Moving & Blinking Cursor -->
